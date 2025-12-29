@@ -1,6 +1,5 @@
 import { describe, it, expect } from 'vitest';
 import * as fc from 'fast-check';
-import { Participant } from '../../../types';
 
 describe('ParticipantList', () => {
   describe('Property Tests', () => {

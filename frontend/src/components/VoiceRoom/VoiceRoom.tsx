@@ -19,7 +19,6 @@ const VoiceRoom: React.FC = () => {
   const [participants, setParticipants] = useState<Participant[]>([]);
   const [isMuted, setIsMuted] = useState(false);
   const [error, setError] = useState<string | null>(null);
-  const [isConnected, setIsConnected] = useState(false);
   const [activeSpeakers, setActiveSpeakers] = useState<Set<string>>(new Set());
   const [showCopied, setShowCopied] = useState(false);
   
@@ -74,7 +73,6 @@ const VoiceRoom: React.FC = () => {
       setTimeout(() => {
         if (signalingClient.current?.isConnected()) {
           signalingClient.current.joinRoom(roomId!, nickname);
-          setIsConnected(true);
           
           // Update local monitoring with real socket ID
           const realId = signalingClient.current.getSocketId();
