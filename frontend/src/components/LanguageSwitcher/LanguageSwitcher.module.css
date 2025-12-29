@@ -1,0 +1,28 @@
+.switcher {
+  display: flex;
+  gap: var(--spacing-xs);
+  background: var(--bg-tertiary);
+  padding: var(--spacing-xs);
+  border-radius: var(--radius-md);
+}
+
+.button {
+  padding: var(--spacing-xs) var(--spacing-sm);
+  background: transparent;
+  color: var(--text-secondary);
+  border-radius: var(--radius-sm);
+  font-size: 0.875rem;
+  font-weight: 600;
+  transition: all var(--transition-fast);
+  min-width: 40px;
+}
+
+.button:hover {
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+}
+
+.button.active {
+  background: var(--accent-primary);
+  color: white;
+}

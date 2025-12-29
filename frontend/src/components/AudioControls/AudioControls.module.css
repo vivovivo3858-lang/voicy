@@ -1,0 +1,49 @@
+.container {
+  display: flex;
+  gap: var(--spacing-md);
+  align-items: center;
+}
+
+.button {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-md) var(--spacing-xl);
+  border-radius: var(--radius-lg);
+  font-size: 1.5rem;
+  font-weight: 600;
+  transition: all var(--transition-fast);
+}
+
+.buttonText {
+  font-size: 1rem;
+}
+
+.muteButton {
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+}
+
+.muteButton:hover {
+  background: var(--border);
+  transform: translateY(-2px);
+}
+
+.muteButton.muted {
+  background: var(--error);
+  color: white;
+}
+
+.leaveButton {
+  background: var(--error);
+  color: white;
+}
+
+.leaveButton:hover {
+  background: #cc0000;
+  transform: translateY(-2px);
+}
+
+.button:active {
+  transform: translateY(0);
+}

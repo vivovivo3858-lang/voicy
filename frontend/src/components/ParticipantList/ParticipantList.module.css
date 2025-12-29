@@ -1,0 +1,67 @@
+.container {
+  height: 100%;
+}
+
+.title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin-bottom: var(--spacing-md);
+  color: var(--text-primary);
+}
+
+.list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  padding: var(--spacing-sm);
+  background: var(--bg-tertiary);
+  border-radius: var(--radius-md);
+  transition: all var(--transition-normal);
+  border: 2px solid transparent;
+}
+
+.item:hover {
+  background: var(--border);
+}
+
+.item.speaking {
+  border-color: var(--success);
+  box-shadow: 0 0 10px rgba(68, 255, 68, 0.3);
+}
+
+.item.speaking .avatar {
+  box-shadow: 0 0 15px rgba(68, 255, 68, 0.5);
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--accent-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 1.125rem;
+  color: white;
+  flex-shrink: 0;
+  transition: box-shadow var(--transition-normal);
+}
+
+.nickname {
+  flex: 1;
+  font-weight: 500;
+}
+
+.badge {
+  margin-left: var(--spacing-sm);
+  color: var(--accent-primary);
+  font-size: 0.875rem;
+}
